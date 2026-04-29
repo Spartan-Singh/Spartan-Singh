@@ -8,7 +8,7 @@ Aspiring Data Scientist @ Michigan State University | Python, SQL, Data Analysis
 
 I am a data science student focused on building reproducible workflows, analyzing real-world datasets, and communicating insights through data visualization. My work combines data analysis, cloud-based pipelines, and structured project development.
 
-You can view my full portfolio at my [portfolio page](https://Spartan-Singh.github.io/YOUR-PORTFOLIO-REPO/)
+You can view my full portfolio at my [portfolio page](https://Spartan-Singh.github.io/)
 
 ---
 
@@ -30,12 +30,21 @@ You can check out the project's repository [here](https://github.com/msu-cmse-co
 
 ---
 
+### Sales Data Analysis and Reproducible Workflow in Python
+- Built a modular data analysis pipeline to clean, merge, and analyze sales and customer datasets
+- Generated summary statistics and visualizations such as revenue by region and category
+- Structured the project for reproducibility with organized code, environment setup, and Docker support  
+You can check out the project's repository [here](https://github.com/Spartan-Singh/cmse492-hw01-dhaliw23)
+
+---
+
 ## Skills
 
 - **Languages & Tools:** Python, SQL, Git/GitHub
 - **Data Analysis:** pandas, numpy  
 - **Visualization:** matplotlib, plotly, seaborn, bokeh  
-- **Cloud & Data Engineering:** AWS S3, Athena, SageMaker  
+- **Cloud & Data Engineering:** AWS S3, Athena, SageMaker
+- **Workflow & Tools:** Docker, virtual environments, reproducible pipelines
 - **Concepts:** Data pipelines, data cleaning, exploratory data analysis, classification models  
 
 ---
